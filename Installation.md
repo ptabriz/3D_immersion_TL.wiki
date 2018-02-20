@@ -1,10 +1,10 @@
 #### 1. Installing and setting up Tangible landscape addon in Blender
-  * Download the repository as a Zip file
   * Create a folder in your hard drive where the Blender file would reside (eg., D:\coupling)
   * Create two sub-directories of ``"Watch"`` and ``"scratch"`` (case sensitive) inside the folder created in the previous step.
-  * Open Blender ``user preferences`` (Alt + Ctrl + U) > Go to ``add-ons`` tab > ``Install from file`` (bottom center of the panel) > locate the zipfile > press enter
+  * Download the repository as a Zip file (3D_immersion_TL.zip)
+  * Open Blender ``user preferences`` (Alt + Ctrl + U) > Go to ``add-ons`` tab > ``Install from file`` (bottom center of the panel) > locate the 3D_immersion_TL.zip file > press enter
   * Select on the addon to activate it.
-  * In the ``Preferences`` tab > ``Coupling folder`` > browse and locate TL_coupling folder (e.g, D:/TL_coupling)
+  * In the ``Preferences`` tab > ``Coupling folder`` > browse and locate the folder created in the first step (e.g, D:\TL_coupling)
   * In the ``Coordinate reference system`` field type-in the 4 digit EPSG code related to your GIS dataset. The provided examples use 3358.
   * Click on ``Save User Settings`` on the bottom left corner of user preferences
 #### 2. Installing and setting up Blender virtual_reality_viewport addon
@@ -27,17 +27,3 @@ In this step we adjust system settings to optimize the viewport rendering perfor
     * In ``Texture`` section set ``Texture limit size`` to Off
     * Set ``Images Draw Method`` to GLSL
   * Click on ``Save User Settings`` on the bottom left corner of user preferences
-## Real-time modeling example
-For testing the real-time modeling you can manually copy sample geospatial data from test folder to the watch folder.  
-* Inside the test folder you can find the following sample data are provided:
-  * Terrain raster (terrain.tif)
-  * Water raster (water.tif)
-  * Multiple vantage points (vantage.shp)
-  * 4 tree patches (patch_class1.png, patch_class2.png, patch_class3.png, patch_class2.png)
-  * Trail (trail.shp)
-* Download the modeling3D.Blend from [here](https://mfr.osf.io/render?url=https://osf.io/dmg37/?action=download%26mode=render).
-* Open modeling3D.Blend
-* Locate Tangible landscape panel from ``Toolshelf`` and click on ``Turn on Watch mode``
-* Copy the test files in one by one starting with the terrain to the ``Watch folder``.
-* Cancel Watch mode at anytime using Right-click or Scape while mouse cursor is in 3D views
-* Toggle Maximize view using ``Ctrl + Up`` or full screen using ``Alt + F10``
