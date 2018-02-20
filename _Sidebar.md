@@ -1,3 +1,3 @@
-* [[How it works]]
-* [[Installation]]
-* [[Usage]]
+## [[How it works]]
+## [[Installation]]
+## [[Usage]]
