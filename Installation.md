@@ -7,7 +7,7 @@
   * In the ``Preferences`` tab > ``Coupling folder`` > browse and locate the folder created in the first step (e.g, D:\TL_coupling)
   * In the ``Coordinate reference system`` field type-in the 4 digit EPSG code related to your GIS dataset. The provided examples use 3358.
   * Click on ``Save User Settings`` on the bottom left corner of user preferences
-### 2. Installing and setting up Blender virtual_reality_viewport addon
+### 2. Installing and setting up BlenderGIS addon
   * Install and activate BlenderGIS addon (for detailed instruction see [BlenderGIS wiki](https://github.com/domlysz/BlenderGIS/wiki/Install-and-usage))
   * Go to ``Preferences`` > ``BlenderGIS preferences`` > ``Spatial reference system`` > add your EPSG 4 digit code and a description  (e.g., 3358 , NAD 1983)
   * From the ``Import/Export panel`` deactivate ``Adjust 3D view`` and ``Force textured solid shading``.
