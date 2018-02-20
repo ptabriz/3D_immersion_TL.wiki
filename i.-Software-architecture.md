@@ -7,3 +7,4 @@ depends upon the type of spatial data and is handled by a module called adapt. A
 3D elements in the scene (i.e. objects, lights, materials, and cameras) reside in a
 Blender file (modeling3D.blend).
 <span style="display:block;text-align:center"><img src="images/coupling_schema.jpg" width=500>
+
