@@ -24,4 +24,4 @@ are linked to the 3D viewport allowing users to navigate the 3D scene (with the
 mouse), adjust and revisit their preferred views.
 * ``The Object properties`` section includes buttons for removing various objects, in this landscape design application it is set to remove Trees and Trail.
 * ``The Rendering and realism`` panel includes buttons for selecting between Cycle and Blender Render engines, and between low-poly and realistic representations. Note : ``Low poly`` rendering is only supported in ``Cycle mode``.
-<span style="display:block;text-align:center"><img src="https://raw.githubusercontent.com/wiki/ptabriz/Realtime_3Drendering_immersion_with_Tangibles/img/gui.jpg" width=200>
+<span style="display:block;text-align:center"><img src="https://raw.githubusercontent.com/wiki/ptabriz/Realtime_3Drendering_immersion_with_Tangibles/wiki/img/gui.jpg" width=200>
