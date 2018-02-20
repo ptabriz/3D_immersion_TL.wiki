@@ -1,3 +1,8 @@
+### Dependencies 
+-   [Blender 2.79](https://www.blender.org/download/)
+-   [BlenderGIS addon](https://github.com/domlysz/BlenderGIS)
+-   [Blender virtual_reality_viewport addon](https://github.com/dfelinto/virtual_reality_viewport)
+
 ### 1. Installing and setting up Tangible landscape addon in Blender
   * Create a folder in your hard drive where the Blender file would reside (eg., D:\coupling)
   * Create two sub-directories of ``"Watch"`` and ``"scratch"`` (case sensitive) inside the folder created in the previous step.
