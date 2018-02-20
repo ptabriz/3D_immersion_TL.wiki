@@ -1,5 +1,5 @@
 #### 1. Installing and setting up Tangible landscape addon in Blender
-  * Download the repository as Zip file
+  * Download the repository as a Zip file
   * Create a folder in your hard drive where the Blender file would reside (eg., D:\coupling)
   * Create two sub-directories of ``"Watch"`` and ``"scratch"`` (case sensitive) inside the folder created in the previous step.
   * Open Blender ``user preferences`` (Alt + Ctrl + U) > Go to ``add-ons`` tab > ``Install from file`` (bottom center of the panel) > locate the zipfile > press enter
