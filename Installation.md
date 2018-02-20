@@ -4,7 +4,7 @@
 -   [Blender virtual_reality_viewport addon](https://github.com/dfelinto/virtual_reality_viewport)
 
 ### 1. Installing and setting up Tangible landscape addon in Blender
-  * Create a folder in your hard drive where the Blender file would reside (eg., D:\coupling)
+  * Create a folder in your hard drive where the Blender file would reside (eg., D:\TL_coupling)
   * Create two sub-directories of ``"Watch"`` and ``"scratch"`` (case sensitive) inside the folder created in the previous step.
   * Download the repository as a Zip file (3D_immersion_TL.zip)
   * Open Blender ``user preferences`` (Alt + Ctrl + U) > Go to ``add-ons`` tab > ``Install from file`` (bottom center of the panel) > locate the 3D_immersion_TL.zip file > press enter
