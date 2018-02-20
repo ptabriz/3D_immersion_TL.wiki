@@ -13,6 +13,7 @@ For testing the real-time modeling you can manually copy sample geospatial data 
 * Copy the test files in one by one starting with the terrain to the ``Watch folder``.
 * Cancel Watch mode at anytime using Right-click or Scape while mouse cursor is in 3D views
 * Toggle Maximize view using ``Ctrl + Up`` or full screen using ``Alt + F10``
+<span style="display:block;text-align:center"><img src="images/gui.JPG" width=500>
 ## Addon features
 * ``Watchmode`` button activates the modal timer
 function and waits for the Geospatial data to be copied to the Watch
@@ -25,4 +26,3 @@ mouse), adjust and revisit their preferred views.
 * ``The Object properties`` section includes buttons for removing various objects, in this landscape design application it is set to remove Trees and Trail.
 * ``The Rendering and realism`` panel includes buttons for selecting between Cycle and Blender Render engines, and between low-poly and realistic representations. Note : ``Low poly`` rendering is only supported in ``Cycle mode``.
 
-<span style="display:block;text-align:center"><img src="images/gui.JPG" width=500>
