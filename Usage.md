@@ -1,5 +1,3 @@
-# Usage
-## Real-time modeling example
 For testing the real-time modeling you can manually copy sample geospatial data from test folder to the watch folder.  
 * Inside the test folder you can find the following sample data are provided:
   * Terrain raster (terrain.tif)

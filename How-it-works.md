@@ -6,5 +6,5 @@ object or creating a new 3D object are applied. The adaptation procedure applied
 depends upon the type of spatial data and is handled by a module called adapt. All
 3D elements in the scene (i.e. objects, lights, materials, and cameras) reside in a
 Blender file (modeling3D.blend).
-<span style="display:block;text-align:center"><img src="images/coupling_schema.jpg" width=500>
+<span style="display:block;text-align:center"><img src="images/coupling_schema.jpg" width=600>
 
