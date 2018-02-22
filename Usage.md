@@ -13,7 +13,7 @@ For testing the real-time modeling you can manually copy sample geospatial data 
 * Cancel Watch mode at any time using Right-click or Scape while mouse cursor is in 3D views
 * Toggle Maximize view using ``Ctrl + Up`` or full screen using ``Alt + F10``
 
-<span style="display:block;text-align:center"><img src="images/anim_test.JPG" width=200>
+<span style="display:block;text-align:center"><img src="images/anim_test.gif" width=200>
 
 ## Addon features
 
