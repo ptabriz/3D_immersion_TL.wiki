@@ -1,18 +1,19 @@
 For testing the real-time modeling you can manually copy sample geospatial data from test folder to the watch folder.  
+* Download and unzip the [test_files](https://osf.io/d5ytf/download)
+* Download the modeling3D.Blend from [here](https://osf.io/dmg37/download)
+* Open modeling3D.Blend
+* Make sure that ``Watch`` and ``scratch`` folders are created inside another folder and that folder is referenced in the addon setup. 
+* Locate Tangible landscape panel from ``Toolshelf`` and click on ``Turn on Watch mode``
 * Inside the test folder you can find the following sample data are provided:
   * Terrain raster (terrain.tif)
   * Water raster (water.tif)
   * Multiple vantage points (vantage.shp)
   * 4 tree patches (patch_class1.png, patch_class2.png, patch_class3.png, patch_class2.png)
-  * Trail (trail.shp)
-* Download the modeling3D.Blend from [here](https://osf.io/dmg37/download).
-* Open modeling3D.Blend
-* Locate Tangible landscape panel from ``Toolshelf`` and click on ``Turn on Watch mode``
-* Copy the test files in one by one starting with the terrain to the ``Watch folder``.
+* Copy the test files in one by one starting with the terrain and water to the ``Watch folder`` (see animation below).
 * Cancel Watch mode at any time using Right-click or Scape while mouse cursor is in 3D views
 * Toggle Maximize view using ``Ctrl + Up`` or full screen using ``Alt + F10``
 
-<span style="display:block;text-align:center"><img src="images/gui.JPG" width=200>
+<span style="display:block;text-align:center"><img src="images/anim_test.gif" width=600>
 
 ## Addon features
 
@@ -26,4 +27,4 @@ are linked to the 3D viewport allowing users to navigate the 3D scene (with the
 mouse), adjust and revisit their preferred views.
 * ``The Object properties`` section includes buttons for removing various objects, in this landscape design application it is set to remove Trees and Trail.
 * ``The Rendering and realism`` panel includes buttons for selecting between Cycle and Blender Render engines, and between low-poly and realistic representations. Note: ``Low poly`` rendering is only supported in ``Cycle mode``.
-
+<span style="display:block;text-align:center"><img src="images/gui.JPG" width=200>
