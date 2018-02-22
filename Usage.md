@@ -14,7 +14,7 @@ For testing the real-time modeling you can manually copy sample geospatial data 
 * Toggle Maximize view using ``Ctrl + Up`` or full screen using ``Alt + F10``
 
 
-\\
+&nbsp;
 <span style="display:block;text-align:center"><img src="images/anim_test.gif" width=600>
 
 ## Addon features
@@ -29,4 +29,5 @@ are linked to the 3D viewport allowing users to navigate the 3D scene (with the
 mouse), adjust and revisit their preferred views.
 * ``The Object properties`` section includes buttons for removing various objects, in this landscape design application it is set to remove Trees and Trail.
 * ``The Rendering and realism`` panel includes buttons for selecting between Cycle and Blender Render engines, and between low-poly and realistic representations. Note: ``Low poly`` rendering is only supported in ``Cycle mode``.
+&nbsp;
 <span style="display:block;text-align:center"><img src="images/gui.JPG" width=200>
