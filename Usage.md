@@ -14,7 +14,7 @@ For testing the real-time modeling you can manually copy sample geospatial data 
 * Toggle Maximize view using ``Ctrl + Up`` or full screen using ``Alt + F10``
 
 
-
+\\
 <span style="display:block;text-align:center"><img src="images/anim_test.gif" width=600>
 
 ## Addon features
