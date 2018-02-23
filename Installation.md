@@ -32,6 +32,7 @@ In this step we adjust system settings to optimize the viewport rendering perfor
     * In ``Texture`` section set ``Texture limit size`` to Off
     * Set ``Images Draw Method`` to GLSL
   * Click on ``Save User Settings`` on the bottom left corner of user preferences
+
 ### 5. Setting up Tangible Landscape connection
     * Install the latest version of the Tangible Landscape
     * In Tangible Landscape addon panel in GrassGIS activate ``Export folder for Blender coupling`` and type-in the path to shared folder created in step 1 (see [Tangible Landscape Wiki](https://github.com/tangible-landscape/grass-tangible-landscape/wiki/Tangible-Landscape-plugin%3A-Output) for more comprehensive instructions).
