@@ -24,17 +24,17 @@
 In this step we adjust system settings to optimize the viewport rendering performance.
   * In the ``Blender User Preferences`` > ``System`` :
     * In ``General`` section > adjust ``DPI`` to increase/decrease icon size based on your preferences and monitor resolution.
-    * In ``OpenGL``section > deactivate ``Mipmaps`` , ``GPU Mipmap Generation``, and ``16Bit Float Textures``
-    * Set ``Selection`` to Automatic
-    * Set ``Anistropic filtering`` to Off
-    * Set ``Window Draw Method`` to Automatic and No MultiSample
-    * Deactivate ``Text Anti-aliasing``
-    * In ``Texture`` section set ``Texture limit size`` to Off
-    * Set ``Images Draw Method`` to GLSL
-  * Click on ``Save User Settings`` on the bottom left corner of user preferences
+    * In ``OpenGL``section > deactivate ``Mipmaps`` , ``GPU Mipmap Generation``, and ``16Bit Float Textures``.
+    * Set ``Selection`` to Automatic.
+    * Set ``Anistropic filtering`` to Off.
+    * Set ``Window Draw Method`` to Automatic and No MultiSample.
+    * Deactivate ``Text Anti-aliasing``.
+    * In ``Texture`` section set ``Texture limit size`` to Off.
+    * Set ``Images Draw Method`` to GLSL.
+  * Click on ``Save User Settings`` on the bottom left corner of user preferences.
 
 ### 5. Setting up Tangible Landscape connection
-    * Install the latest version of the Tangible Landscape
-    * In Tangible Landscape addon panel in GrassGIS activate ``Export folder for Blender coupling`` and type-in the path to shared folder created in step 1 (see [Tangible Landscape Wiki](https://github.com/tangible-landscape/grass-tangible-landscape/wiki/Tangible-Landscape-plugin%3A-Output) for more comprehensive instructions).
-    Note: if you are using separate computers for GrassGIS and Blender (recommended) then use the network shared path. For better performance we suggest creating the source folder in the Blender computer. 
+  * Install the latest version of the Tangible Landscape
+  * In Tangible Landscape addon panel in GrassGIS activate ``Export folder for Blender coupling`` and type-in the path to shared folder created in step 1 (see [Tangible Landscape Wiki](https://github.com/tangible-landscape/grass-tangible-landscape/wiki/Tangible-Landscape-plugin%3A-Output) for more comprehensive instructions).
+  Note: if you are using separate computers for GrassGIS and Blender (recommended) then use the network shared path. For better performance we suggest creating the source folder in the Blender computer. 
 
