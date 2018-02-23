@@ -17,13 +17,13 @@
   * Go to ``Preferences`` > ``BlenderGIS preferences`` > ``Spatial reference system`` > add your EPSG 4 digit code and a description  (e.g., 3358 , NAD 1983)
   * From the ``Import/Export panel`` deactivate ``Adjust 3D view`` and ``Force textured solid shading``.
   * Click on ``Save User Settings`` on the bottom left corner of user preferences
-### 3. Installing and setting up Blender virtual_reality_viewport addon
+### 3. Installing and setting up Blender virtual_reality_viewport addon (optional)
   * Install and activate VR addon (for detailed instruction see [addon installation guide](https://github.com/dfelinto/virtual_reality_viewport))
   * Click on ``Save User Settings`` on the bottom left corner of user preferences
 ### 4. Optimizing the blender scene
 In this step we adjust system settings to optimize the viewport rendering performance.
   * In the ``Blender User Preferences`` > ``System`` :
-    * In ``General`` section > adjust ``DPI``to increase/decrease icon size based on your preferences and monitor resolution.
+    * In ``General`` section > adjust ``DPI`` to increase/decrease icon size based on your preferences and monitor resolution.
     * In ``OpenGL``section > deactivate ``Mipmaps`` , ``GPU Mipmap Generation``, and ``16Bit Float Textures``
     * Set ``Selection`` to Automatic
     * Set ``Anistropic filtering`` to Off
@@ -36,5 +36,5 @@ In this step we adjust system settings to optimize the viewport rendering perfor
 ### 5. Setting up Tangible Landscape connection
     * Install the latest version of the Tangible Landscape
     * In Tangible Landscape addon panel in GrassGIS activate ``Export folder for Blender coupling`` and type-in the path to shared folder created in step 1 (see [Tangible Landscape Wiki](https://github.com/tangible-landscape/grass-tangible-landscape/wiki/Tangible-Landscape-plugin%3A-Output) for more comprehensive instructions).
-    * if you are using separate computers for GrassGIS and Blender (recommended), then type-in the shared network path. For better performance we suggest creating the source folder in the Blender computer. 
+    Note: if you are using separate computers for GrassGIS and Blender (recommended) then use the network shared path. For better performance we suggest creating the source folder in the Blender computer. 
 
