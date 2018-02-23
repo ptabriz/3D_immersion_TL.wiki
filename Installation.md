@@ -36,5 +36,5 @@ In this step we adjust system settings to optimize the viewport rendering perfor
 ### 5. Setting up Tangible Landscape connection
   * Install the latest version of the Tangible Landscape
   * In Tangible Landscape addon panel in GrassGIS activate ``Export folder for Blender coupling`` and type-in the path to shared folder created in step 1 (see [Tangible Landscape Wiki](https://github.com/tangible-landscape/grass-tangible-landscape/wiki/Tangible-Landscape-plugin%3A-Output) for more comprehensive instructions).
-  Note: if you are using separate computers for GrassGIS and Blender (recommended) then use the network shared path. For better performance we suggest creating the source folder in the Blender computer. 
+     * Note: if you are using separate computers for GrassGIS and Blender (recommended) then use the network shared path. For better performance we suggest creating the source folder in the Blender computer. 
 
